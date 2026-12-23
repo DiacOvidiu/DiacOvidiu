@@ -1,71 +1,44 @@
+# Hi, I'm Ovidiu Diac 👋
 
-# Welcome to my github profile ! -.-
+**Full-Stack Developer | TypeScript, React, Next.js & PostgreSQL | AI-Assisted Development**
 
-- Contact e-mail: diacovidiu15@gmail.com
-- Linkedin profile: https://www.linkedin.com/in/ovidiu-diac-438162154/
+Based in Romania, I build web applications and internal business tools, combining full-stack development with over 7 years of experience in manual and automated software testing.
 
+I use AI coding tools such as Claude Code daily to accelerate implementation. I define requirements, review changes, test critical business workflows, and help deliver reliable software.
 
-# Hi, I'm Ovidiu! 👋
-I am a passionate Software Tester from Romania !
+## What I work on
 
-"If we want to be serious about quality, it is time to get tired of finding bugs and start preventing their happening in the first place."
+- Full-stack applications and responsive websites with React, Next.js and TypeScript.
+- PostgreSQL-backed workflows, ERP features and REST API integrations with PHP and Symfony.
+- Internal tools, dashboards and business process automation.
+- AI-assisted development, AI agents and Model Context Protocol (MCP).
+- QA automation, regression testing and evidence-based validation of software changes.
 
+## Technical skills
 
-My name is Ovidiu and I'm a manual & automation web tester. 
+| Area | Technologies and practices |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend & data | PostgreSQL, PHP, Symfony, REST APIs |
+| AI-assisted development | Claude Code, AI agents, MCP |
+| Testing & quality | Playwright, Python, Selenium, Postman, manual and automated testing |
+| Development workflow | Git, Docker, Jenkins, CI/CD |
 
+## Experience
 
-# TECHNICAL AND ORGANIZATIONAL SKILLS
-- Time management, problem solving, communication
-- Excellent bug reporting & test case writing skills
-- Excellent test reporting skills (test plan writing-Test progress & summary report writing)
-- Mobile iOS application testing skills
-- Web application testing skills
-- Slot-machine testing skills
-- Basic API Testing knowledge using Postman
+| Period | Role |
+| --- | --- |
+| July 2026 – Present | Full-Stack Developer · Travelio |
+| February 2025 – Present | Freelance React & Next.js Developer |
+| September 2023 – July 2026 | QA Engineer · Travelio |
+| March 2018 – August 2023 | QA Engineer · Baum Games |
 
-# EXPERIENCE
-[Mar.2018 - Aug.2023] QA Manual Tester (Baum Games)
+My QA background shapes how I approach development: understand the business requirements, anticipate edge cases, verify the implementation, and test before release.
 
-[Sept.2023 - Present] Manual & Automation Web Tester (Travelio Romania - FILIP NET SRL)
+## Public work and contact
 
-          Project: Karpaten Tourism (ERP+Website)
-
-
-# Activities performed during my day-to-day activities:
-
-- writing test plans, test cases, defect reports, test progress & summary reports
-- ensure quality, integrity, efficiency
-- contribute to process development and improvement
-- ensure good functionality of the software
-- check accounting, corrections and implementations
-- debugging and defect reproduction
-- prioritise tests
-- create testing documentation
-- create automation tests
-
-=> Programs in which I contributed as a tester: internal programs, slot-machine, casino online, tourism projects
-
-=> Types of testing that I used: retesting, regression testing, functional and non-functional testing (compatibility testing, usability testing, sanity testing)
-
-=> Test techniques that I used: equivalence partitioning / boundary value analysis, exploratory testing, error guessing
-
-=> Levels of testings that I used: system testing, acceptance testing
-
-# Manual Testing Course
-- Intro to Testing (General Testing Concepts)
-- Test Design Techniques (Static, Dynamic - Blackbox,Whitebox)
-- Risk Based Testing
-- Testing Tools
-- Basics of API Testing
-- Intro to SQL
-- MySQL Workbench
-
-# Tools
-- Postman
-- OpenProject
-- Jira
-- Zephyr
-- Selenium
-- BitBucket
-  
+- [Personal portfolio](https://www.diacovidiu.ro/)
+- [Travelio](https://www.travelio.ro/)
+- [BugHunter – QA community](https://www.bughunter.ro/)
+- [LinkedIn](https://www.linkedin.com/in/ovidiu-diac-438162154/)
 
